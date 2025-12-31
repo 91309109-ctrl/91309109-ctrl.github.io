@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台灣前五大指標性跨年煙火秀</title>
+    <!-- 使用 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+            scroll-behavior: smooth;
+        }
+        
+        /* 漸層文字效果 */
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* 英雄區背景圖層 */
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(2, 6, 23, 0.4) 0%, rgba(2, 6, 23, 1) 100%);
+        }
+
+        /* 卡片懸停與陰影 */
+        .img-container {
+            overflow: hidden;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .img-container:hover {
+            transform: scale(1.02);
+        }
+
+        .img-container img {
+            transition: transform 0.7s ease;
+        }
+
+        .img-container:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 英雄區 (Hero Section) -->
+    <header class="relative h-[70vh] w-full flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1577174411603-52467a99f79c?auto=format&fit=crop&q=80&w=1600" 
+                 class="w-full h-full object-cover" alt="">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">台灣 <span class="gradient-text">跨年煙火</span> 盛典</h1>
+            <p class="text-lg md:text-2xl text-slate-400 max-w-3xl mx-auto font-light">
+                探索全台最震撼的午夜驚喜，從摩天大樓到靜謐湖畔的視覺饗宴。
+            </p>
+            <div class="mt-10">
+                <a href="#main-content" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-lg shadow-blue-900/20">
+                    開始探索
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="max-w-6xl mx-auto px-6 py-20 space-y-32">
+
+        <!-- 1. 台北 101 -->
+        <section class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 space-y-6">
+                <span class="text-blue-500 font-bold tracking-widest uppercase text-sm italic">TOP 01</span>
+                <h2 class="text-4xl font-bold">台北 101：摩天大樓煙火秀</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    台北 101 煙火是全球少見的建築結構發射式煙火。近年更結合巨型 LED 燈光網「T-Pad」，讓煙火與動態影像同步呈現，編織出壯闊的視覺敘事。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">建築發射技術</span>
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">LED 藝術同步</span>
+                </div>
+                <div class="pt-4 border-t border-slate-800">
+                    <p class="text-slate-300"><strong>📍 推薦觀賞點：</strong> 象山攝影平台、信義區市府廣場、內湖劍南山</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1552912858-23e08ac72154?auto=format&fit=crop&q=80&w=1000" 
+                         alt="" class="w-full h-[450px] object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 義大世界 -->
+        <section class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&q=80&w=1000" 
+                         alt="" class="w-full h-[450px] object-cover">
+                </div>
+            </div>
+            <div class="space-y-6">
+                <span class="text-purple-500 font-bold tracking-widest uppercase text-sm italic">TOP 02</span>
+                <h2 class="text-4xl font-bold">高雄 義大世界：最長煙火盛宴</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    義大世界以施放時間長度聞名全台，常態性施放超過 999 秒。位於開闊的義守大學校區，讓大型藝術煙火能以最高層次綻放，展現歐式莊園般的浪漫火光。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">全台時長第一</span>
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">藝術高空花火</span>
+                </div>
+                <div class="pt-4 border-t border-slate-800">
+                    <p class="text-slate-300"><strong>📍 推薦觀賞點：</strong> 義守大學綜合教學大樓前、義大世界大草坪</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 劍湖山世界 -->
+        <section class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 space-y-6">
+                <span class="text-orange-500 font-bold tracking-widest uppercase text-sm italic">TOP 03</span>
+                <h2 class="text-4xl font-bold">雲林 劍湖山世界：摩天輪煙火</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    利用園區摩天輪作為主發射台，營造出花開綻放的圓潤美感。無人機燈光秀與投影技術的結合，讓原本就歡樂的遊樂園氣氛在午夜瞬間沸騰。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">無人機燈光秀</span>
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">環狀煙火美學</span>
+                </div>
+                <div class="pt-4 border-t border-slate-800">
+                    <p class="text-slate-300"><strong>📍 推薦觀賞點：</strong> 劍湖山園區內、古坑周邊山區</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1549448580-08670c538a7c?auto=format&fit=crop&q=80&w=1000" 
+                         alt="" class="w-full h-[450px] object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 高雄夢時代 -->
+        <section class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1624838421008-01186716a75a?auto=format&fit=crop&q=80&w=1000" 
+                         alt="" class="w-full h-[450px] object-cover">
+                </div>
+            </div>
+            <div class="space-y-6">
+                <span class="text-cyan-500 font-bold tracking-widest uppercase text-sm italic">TOP 04</span>
+                <h2 class="text-4xl font-bold">高雄 夢時代：港灣海景煙火</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    擁有壯闊的亞灣區港灣景觀，煙火在時代大道與鄰近港區同步施放。海面倒影與天空火花構成絕美的對稱視角，展現港都特有的豪氣與活力。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">雙面海空效果</span>
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">港灣城市地景</span>
+                </div>
+                <div class="pt-4 border-t border-slate-800">
+                    <p class="text-slate-300"><strong>📍 推薦觀賞點：</strong> 時代大道廣場、高流中心、鯨魚堤岸</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 日月潭 -->
+        <section class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 space-y-6">
+                <span class="text-emerald-500 font-bold tracking-widest uppercase text-sm italic">TOP 05</span>
+                <h2 class="text-4xl font-bold">南投 日月潭：湖光山色倒影</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    主打優雅安謐的山水美學。煙火在水社與伊達邵雙碼頭同時綻放，璀璨倒映在平靜湖面上，相較於城市的喧囂，這裡更多了一份靈動感與意境之美。
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">水面倒影美學</span>
+                    <span class="bg-slate-800 border border-slate-700 px-4 py-1 rounded-full text-sm">浪漫靜謐氛圍</span>
+                </div>
+                <div class="pt-4 border-t border-slate-800">
+                    <p class="text-slate-300"><strong>📍 推薦觀賞點：</strong> 水社碼頭、伊達邵碼頭、梅荷園</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1545652195-9e67270f8072?auto=format&fit=crop&q=80&w=1000" 
+                         alt="" class="w-full h-[450px] object-cover">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-16 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-2xl font-bold mb-4 gradient-text">準備好迎接新年了嗎？</h3>
+            <p class="text-slate-500 mb-8">無論身處何地，希望璀璨的火光能為您帶來美好的新起點。</p>
+            <div class="flex justify-center space-x-6">
+                <p class="text-slate-600 text-sm">© 2025 台灣跨年煙火觀光指南</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
